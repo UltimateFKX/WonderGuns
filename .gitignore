@@ -1,0 +1,10 @@
+# Arquivos acima do limite de 100 MB do GitHub.
+# Vao como anexo na secao "Releases" do repositorio.
+client+server/dreamshift-0.2.2-hotfix-forge.jar
+client+server/the_wonderland-3.0.3-1.20.1-forge.jar
+
+# Lixo de sistema/editor
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

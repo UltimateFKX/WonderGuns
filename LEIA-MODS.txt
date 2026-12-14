@@ -1,0 +1,50 @@
+PACK 1.20.1 FORGE - DIVISAO DAS PASTAS
+======================================
+
+client+server/  -> esses MODS TEM QUE SER IGUAIS no servidor e em TODOS os clients
+  ARMAS
+  - pointblank-forge-1.20.1-1.11.1.jar ........ Point Blank
+  - ApexGunAddon-1.20.1-0.0.2.jar ............. Apex Guns (addon do CGM)
+  - CGM-Unofficial-1.4.20+Forge+1.20.1.jar .... MrCrayfish's Gun Mod (port 1.20.1)
+  - framework-forge-1.20.1-0.8.0.jar .......... Framework (precisa do CGM)
+  - lrtactical-forge-1.20.1-0.4.4.jar ......... LesRaisins Tactical
+  - tacz-forge-1.20.1-1.2.0-hotfix2.jar ....... Timeless & Classics Zero (precisa do lrtactical)
+
+  TERROR
+  - thebrokenscript-1.9.3-forge-1.20.1.jar .... The Broken Script
+  - the_wonderland-3.0.3-1.20.1-forge.jar ...... The Wonderland
+  - dreamshift-0.2.2-hotfix-forge.jar .......... Dreamshift
+  - architectury-9.2.14-forge.jar .............. Architectury (precisa do dreamshift)
+
+  VEICULOS
+  - Forge-1.20.1-Modern-Fighters-IA-0.0.9.jar .. Modern Fighters (cacas)
+  - immersive_aircraft-1.5.0+1.20.1-forge.jar .. Immersive Aircraft (precisa do Modern Fighters)
+
+  MECANICA / BIBLIOTECAS
+  - immersive-portals-3.0.7-all.jar ............ Immersive Portals
+  - cloth-config-11.1.165-forge.jar ............ Cloth Config
+  - geckolib-forge-1.20.1-4.8.6.jar ............ GeckoLib
+
+  OTIMIZACAO (funcionam nos dois lados)
+  - modernfix-forge-5.28.9-mc1.20.1.jar ........ ModernFix
+  - ferritecore-6.0.1-forge.jar ................ FerriteCore
+  - KryptonReforged-0.2.3.jar .................. Krypton (o mod pede no client tambem)
+  - alltheleaks-1.1.6-1.20.1-forge.jar ......... All The Leaks
+  - DistantHorizons-3.4.1-1.20.1-fabric-forge.jar  Distant Horizons (client precisa pra ver o LOD)
+
+client/  -> SO no client, o servidor NAO precisa
+  - embeddium-0.3.31+mc1.20.1.jar .............. renderizacao
+  - oculus-mc1.20.1-1.8.0.jar .................. shaders (compativel com DH 3.4.1)
+  - BadOptimizations-3.0.1-1.20.1.jar .......... performance
+  - sodium_dynamic_lights-2.0.0-1.20.1-forge.jar  luz dinamica
+  - shaderpacks/iterationT 3.2.0.zip ........... shaderpack (pasta shaderpacks, nao em mods)
+
+server/  -> SO no servidor
+  - Chunky-1.3.146.jar ......................... pre-gerador de mundo
+  (nenhum outro mod da lista e exclusivo de servidor; os de otimizacao
+   tambem ajudam o client, por isso ficaram em client+server)
+
+COMO USAR
+- Servidor: copie client+server/*.jar + server/*.jar para a pasta mods
+- Client: copie client+server/*.jar + client/*.jar para a pasta mods
+  e client/shaderpacks/*.zip para a pasta shaderpacks
