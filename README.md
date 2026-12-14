@@ -39,8 +39,8 @@ E o conteúdo de `client/shaderpacks/` para a pasta `shaderpacks/`.
 | Mod | Arquivo |
 |---|---|
 | The Broken Script | `thebrokenscript-1.9.3-forge-1.20.1.jar` |
-| The Wonderland | `the_wonderland-3.0.3-1.20.1-forge.jar` *(Release)* |
-| Dreamshift | `dreamshift-0.2.2-hotfix-forge.jar` *(Release)* |
+| The Wonderland | `the_wonderland-3.0.3-1.20.1-forge.jar` ([Release](https://github.com/UltimateFKX/WonderGuns/releases/latest)) |
+| Dreamshift | `dreamshift-0.2.2-hotfix-forge.jar` ([Release](https://github.com/UltimateFKX/WonderGuns/releases/latest)) |
 | Architectury API | `architectury-9.2.14-forge.jar` |
 
 ### Veículos (client+server)
@@ -82,12 +82,14 @@ E o conteúdo de `client/shaderpacks/` para a pasta `shaderpacks/`.
 ## Arquivos grandes (fora do git)
 
 Estes dois passam do limite de 100 MB por arquivo do GitHub, então não estão
-versionados. Baixe na aba **Releases** deste repositório:
+versionados. Baixe na aba [**Releases**](https://github.com/UltimateFKX/WonderGuns/releases/latest):
 
-- `dreamshift-0.2.2-hotfix-forge.jar` (~322 MB) — [Modrinth](https://modrinth.com/mod/dreamshift)
-- `the_wonderland-3.0.3-1.20.1-forge.jar` (~168 MB) — [Modrinth](https://modrinth.com/mod/the-wonderland)
+- [`dreamshift-0.2.2-hotfix-forge.jar`](https://github.com/UltimateFKX/WonderGuns/releases/latest/download/dreamshift-0.2.2-hotfix-forge.jar) (~322 MB)
+- [`the_wonderland-3.0.3-1.20.1-forge.jar`](https://github.com/UltimateFKX/WonderGuns/releases/latest/download/the_wonderland-3.0.3-1.20.1-forge.jar) (~168 MB)
 
-Coloque os dois em `client+server/` depois de baixar.
+Coloque os dois em `client+server/` depois de baixar. Alternativa oficial:
+[Modrinth — Dreamshift](https://modrinth.com/mod/dreamshift) e
+[Modrinth — The Wonderland](https://modrinth.com/mod/the-wonderland).
 
 ## Observações
 
